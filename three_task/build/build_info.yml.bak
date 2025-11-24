@@ -1,0 +1,5 @@
+west:
+  command: C:\Users\Admin\AppData\Local\Programs\Python\Python313\Scripts\west build
+    -b nrf52840dk/nrf52840 -p always
+  topdir: C:\Users\Admin\zephyrproject
+  version: 1.5.0

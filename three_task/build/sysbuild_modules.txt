@@ -1,0 +1,1 @@
+"mcuboot":"C:/Users/Admin/zephyrproject/bootloader/mcuboot":"C:/Users/Admin/zephyrproject/bootloader/mcuboot/boot/zephyr/sysbuild"

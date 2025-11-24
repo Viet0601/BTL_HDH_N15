@@ -1,0 +1,61 @@
+cmake:
+  application:
+    configuration-dir: 'C:/Users/Admin/zephyrproject/applications/btl'
+    source-dir: 'C:/Users/Admin/zephyrproject/applications/btl'
+  board:
+    name: 'nrf52840dk'
+    path:
+     - 'C:/Users/Admin/zephyrproject/zephyr/boards/nordic/nrf52840dk'
+    qualifiers: 'nrf52840'
+    revision: ''
+  devicetree:
+    bindings-dirs:
+     - 'C:/Users/Admin/zephyrproject/zephyr/dts/bindings'
+    files:
+     - 'C:/Users/Admin/zephyrproject/zephyr/boards/nordic/nrf52840dk/nrf52840dk_nrf52840.dts'
+    include-dirs:
+     - 'C:/Users/Admin/zephyrproject/modules/hal/ambiq/dts'
+     - 'C:/Users/Admin/zephyrproject/modules/hal/atmel/include'
+     - 'C:/Users/Admin/zephyrproject/modules/hal/bouffalolab/include'
+     - 'C:/Users/Admin/zephyrproject/modules/hal/bouffalolab/include/zephyr'
+     - 'C:/Users/Admin/zephyrproject/modules/hal/gigadevice/include'
+     - 'C:/Users/Admin/zephyrproject/modules/hal/microchip/include'
+     - 'C:/Users/Admin/zephyrproject/modules/hal/microchip/dts'
+     - 'C:/Users/Admin/zephyrproject/modules/hal/nuvoton/dts'
+     - 'C:/Users/Admin/zephyrproject/modules/hal/nxp/dts'
+     - 'C:/Users/Admin/zephyrproject/modules/hal/stm32/dts'
+     - 'C:/Users/Admin/zephyrproject/modules/hal/ti/dts'
+     - 'C:/Users/Admin/zephyrproject/zephyr/include'
+     - 'C:/Users/Admin/zephyrproject/zephyr/include/zephyr'
+     - 'C:/Users/Admin/zephyrproject/zephyr/dts/common'
+     - 'C:/Users/Admin/zephyrproject/zephyr/dts/vendor'
+     - 'C:/Users/Admin/zephyrproject/zephyr/dts/rx'
+     - 'C:/Users/Admin/zephyrproject/zephyr/dts/x86'
+     - 'C:/Users/Admin/zephyrproject/zephyr/dts/xtensa'
+     - 'C:/Users/Admin/zephyrproject/zephyr/dts/sparc'
+     - 'C:/Users/Admin/zephyrproject/zephyr/dts/riscv'
+     - 'C:/Users/Admin/zephyrproject/zephyr/dts/posix'
+     - 'C:/Users/Admin/zephyrproject/zephyr/dts/arm64'
+     - 'C:/Users/Admin/zephyrproject/zephyr/dts/arm'
+     - 'C:/Users/Admin/zephyrproject/zephyr/dts/arc'
+     - 'C:/Users/Admin/zephyrproject/zephyr/dts'
+  kconfig:
+    files:
+     - 'C:/Users/Admin/zephyrproject/zephyr/boards/nordic/nrf52840dk/nrf52840dk_nrf52840_defconfig'
+     - 'C:/Users/Admin/zephyrproject/applications/btl/prj.conf'
+    user-files:
+     - 'C:/Users/Admin/zephyrproject/applications/btl/prj.conf'
+  toolchain:
+    name: 'zephyr'
+    path: 'C:/Users/Admin/Downloads/zephyr-sdk-0.17.4_windows-x86_64/zephyr-sdk-0.17.4'
+  vendor-specific:
+    nordic:
+      svdfile: 'C:/Users/Admin/zephyrproject/modules/hal/nordic/nrfx/mdk/nrf52840.svd'
+  zephyr:
+    version: '4.2.0'
+    zephyr-base: 'C:/Users/Admin/zephyrproject/zephyr'
+version: '0.1.0'
+west:
+  command: 'C:\Users\Admin\AppData\Local\Programs\Python\Python313\Scripts\west build -b nrf52840dk/nrf52840 -p always'
+  topdir: 'C:\Users\Admin\zephyrproject'
+  version: '1.5.0'

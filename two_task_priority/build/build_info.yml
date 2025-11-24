@@ -1,0 +1,58 @@
+cmake:
+  application:
+    configuration-dir: 'C:/Users/OS/zephyrproject/two_task_pr'
+    source-dir: 'C:/Users/OS/zephyrproject/two_task_pr'
+  board:
+    name: 'qemu_x86'
+    path:
+     - 'C:/Users/OS/zephyrproject/zephyr/boards/qemu/x86'
+    qualifiers: 'atom'
+    revision: ''
+  devicetree:
+    bindings-dirs:
+     - 'C:/Users/OS/zephyrproject/zephyr/dts/bindings'
+    files:
+     - 'C:/Users/OS/zephyrproject/zephyr/boards/qemu/x86/qemu_x86.dts'
+    include-dirs:
+     - 'C:/Users/OS/zephyrproject/modules/hal/ambiq/dts'
+     - 'C:/Users/OS/zephyrproject/modules/hal/atmel/include'
+     - 'C:/Users/OS/zephyrproject/modules/hal/bouffalolab/include'
+     - 'C:/Users/OS/zephyrproject/modules/hal/bouffalolab/include/zephyr'
+     - 'C:/Users/OS/zephyrproject/modules/hal/gigadevice/include'
+     - 'C:/Users/OS/zephyrproject/modules/hal/microchip/include'
+     - 'C:/Users/OS/zephyrproject/modules/hal/microchip/dts'
+     - 'C:/Users/OS/zephyrproject/modules/hal/nuvoton/dts'
+     - 'C:/Users/OS/zephyrproject/modules/hal/nxp/dts'
+     - 'C:/Users/OS/zephyrproject/modules/hal/stm32/dts'
+     - 'C:/Users/OS/zephyrproject/modules/hal/ti/dts'
+     - 'C:/Users/OS/zephyrproject/zephyr/include'
+     - 'C:/Users/OS/zephyrproject/zephyr/include/zephyr'
+     - 'C:/Users/OS/zephyrproject/zephyr/dts/common'
+     - 'C:/Users/OS/zephyrproject/zephyr/dts/vendor'
+     - 'C:/Users/OS/zephyrproject/zephyr/dts/rx'
+     - 'C:/Users/OS/zephyrproject/zephyr/dts/x86'
+     - 'C:/Users/OS/zephyrproject/zephyr/dts/xtensa'
+     - 'C:/Users/OS/zephyrproject/zephyr/dts/sparc'
+     - 'C:/Users/OS/zephyrproject/zephyr/dts/riscv'
+     - 'C:/Users/OS/zephyrproject/zephyr/dts/posix'
+     - 'C:/Users/OS/zephyrproject/zephyr/dts/arm64'
+     - 'C:/Users/OS/zephyrproject/zephyr/dts/arm'
+     - 'C:/Users/OS/zephyrproject/zephyr/dts/arc'
+     - 'C:/Users/OS/zephyrproject/zephyr/dts'
+  kconfig:
+    files:
+     - 'C:/Users/OS/zephyrproject/zephyr/boards/qemu/x86/qemu_x86_defconfig'
+     - 'C:/Users/OS/zephyrproject/two_task_pr/prj.conf'
+    user-files:
+     - 'C:/Users/OS/zephyrproject/two_task_pr/prj.conf'
+  toolchain:
+    name: 'zephyr'
+    path: 'C:/Users/OS/zephyr-sdk-0.17.4'
+  zephyr:
+    version: '4.3.0-rc1'
+    zephyr-base: 'C:/Users/OS/zephyrproject/zephyr'
+version: '0.1.0'
+west:
+  command: 'C:\Users\OS\zephyrproject\.venv\Scripts\west build -p always -b qemu_x86 .'
+  topdir: 'C:\Users\OS\zephyrproject'
+  version: '1.5.0'

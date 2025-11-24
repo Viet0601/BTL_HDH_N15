@@ -1,0 +1,5 @@
+west:
+  command: C:\Users\OS\zephyrproject\.venv\Scripts\west build -p always -b qemu_x86
+    .
+  topdir: C:\Users\OS\zephyrproject
+  version: 1.5.0
